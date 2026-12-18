@@ -9,6 +9,7 @@ export default defineNuxtConfig({
 	debug: false,
 	runtimeConfig: {
 		apiBase: 'https://tidideckasast.beget.app/webhook',
+		botToken: '',
 		public: {
 			orderVisible: false
 		}

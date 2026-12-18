@@ -1,4 +1,4 @@
-import { f as fetchDefaults, g as useRequestFetch, $ as $fetch$2 } from '../virtual/entry.mjs';
+import { f as fetchDefaults, c as useRequestFetch, $ as $fetch$2 } from '../virtual/entry.mjs';
 import { d as defineKeyedFunctionFactory, a as dataDiagnostics, u as useAsyncData } from './asyncData-D2HMHIUX.mjs';
 import { computed, toValue, reactive } from 'vue';
 import { isPlainObject } from '@vue/shared';

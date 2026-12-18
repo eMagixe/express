@@ -38,7 +38,6 @@ useHead({
 <template>
 	<SectionWelcome />
 	<SectionAdvantages />
-	<SectionReviews />
 	<SectionQuestions />
 	<LazySectionOrder />
 </template>

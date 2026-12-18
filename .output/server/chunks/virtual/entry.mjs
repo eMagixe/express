@@ -1031,17 +1031,17 @@ var virtual_nuxt_node_modules_2F_cache_2Fnuxt_2F_nuxt_2Froutes_default = [
 	{
 		name: "directions-kumertau-ufa",
 		path: "/directions/kumertau-ufa",
-		component: () => import('../build/kumertau-ufa-CzE8chTY.mjs')
+		component: () => import('../build/kumertau-ufa-vtQlKzNx.mjs')
 	},
 	{
 		name: "directions-meleuz-ufa",
 		path: "/directions/meleuz-ufa",
-		component: () => import('../build/meleuz-ufa-B5GyRNfs.mjs')
+		component: () => import('../build/meleuz-ufa-BndZI2Q6.mjs')
 	},
 	{
 		name: "directions-salavat-ufa",
 		path: "/directions/salavat-ufa",
-		component: () => import('../build/salavat-ufa-Di-9OjOS.mjs')
+		component: () => import('../build/salavat-ufa-DmVT3wzc.mjs')
 	},
 	{
 		name: "contacts",
@@ -1055,7 +1055,7 @@ var virtual_nuxt_node_modules_2F_cache_2Fnuxt_2F_nuxt_2Froutes_default = [
 			layout: "dashboard",
 			"middleware": "auth"
 		},
-		component: () => import('../build/dashboard-CrNByPGW.mjs')
+		component: () => import('../build/dashboard-Cd7CKfB-.mjs')
 	},
 	{
 		name: "directions",
@@ -1070,7 +1070,7 @@ var virtual_nuxt_node_modules_2F_cache_2Fnuxt_2F_nuxt_2Froutes_default = [
 	{
 		name: "index",
 		path: "/",
-		component: () => import('../build/pages-BrxbIEDM.mjs')
+		component: () => import('../build/pages-D3Cx0DOZ.mjs')
 	}
 ];
 //#endregion
@@ -1805,8 +1805,8 @@ function resolveLayoutName(route, name) {
 //#endregion
 //#region virtual:nuxt:node_modules%2F.cache%2Fnuxt%2F.nuxt%2Flayouts.mjs
 var virtual_nuxt_node_modules_2F_cache_2Fnuxt_2F_nuxt_2Flayouts_default = {
-	dashboard: defineAsyncComponent(() => import('../build/dashboard-BPBAWdTB.mjs').then((m) => m.default || m)),
-	default: defineAsyncComponent(() => import('../build/default-Hlp3SH0S.mjs').then((n) => n.t).then((m) => m.default || m)),
+	dashboard: defineAsyncComponent(() => import('../build/dashboard-DrNmQFSY.mjs').then((m) => m.default || m)),
+	default: defineAsyncComponent(() => import('../build/default-Cykzhx_K.mjs').then((n) => n.t).then((m) => m.default || m)),
 	empty: defineAsyncComponent(() => import('../build/empty-Dz1Q1BdG.mjs').then((m) => m.default || m))
 };
 //#endregion
@@ -2179,4 +2179,4 @@ const entry = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.defineProperty({
   default: entry_default
 }, Symbol.toStringTag, { value: 'Module' }));
 
-export { $fetch$2 as $, _plugin_vue_export_helper_default as _, useAppConfig as a, useHead$1 as b, useRoute$1 as c, defineNuxtRouteMiddleware as d, executeAsync as e, fetchDefaults as f, useRequestFetch as g, useNuxtApp as h, useRuntimeConfig as i, appDiagnostics as j, asyncDataDefaults as k, prodReporters as l, docsBase as m, navigateTo as n, createError$1 as o, page_default as p, sanitizeTag as q, useRouter as r, stateDiagnostics as s, encodeRoutePath as t, useSeoMeta$1 as u, virtual_nuxt_node_modules_2F_cache_2Fnuxt_2F_nuxt_2Fapp_config_default as v, resolveRouteObject as w, nuxtLinkDefaults as x, onPrehydrate as y, entry as z };
+export { $fetch$2 as $, _plugin_vue_export_helper_default as _, useAppConfig as a, useHead$1 as b, useRequestFetch as c, defineNuxtRouteMiddleware as d, executeAsync as e, fetchDefaults as f, useRoute$1 as g, useNuxtApp as h, useRuntimeConfig as i, appDiagnostics as j, asyncDataDefaults as k, prodReporters as l, docsBase as m, navigateTo as n, createError$1 as o, page_default as p, sanitizeTag as q, useRouter as r, stateDiagnostics as s, encodeRoutePath as t, useSeoMeta$1 as u, virtual_nuxt_node_modules_2F_cache_2Fnuxt_2F_nuxt_2Fapp_config_default as v, resolveRouteObject as w, nuxtLinkDefaults as x, onPrehydrate as y, entry as z };
